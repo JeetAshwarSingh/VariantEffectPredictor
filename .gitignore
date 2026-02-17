@@ -1,0 +1,7 @@
+*.fa
+*.fai
+*.db
+*.vcf.gz
+*.tbi
+*.gtf
+*.csv

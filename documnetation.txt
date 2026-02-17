@@ -1,0 +1,17 @@
+VCF
+ ↓
+Variant parsing
+ ↓
+Mutation type classification
+ ↓
+Feature mapping (GFF)
+ ↓
+CDS reconstruction
+ ↓
+Codon change
+ ↓
+Protein translation
+ ↓
+Effect classification
+ ↓
+(Optional) domain / splice / regulatory analysis
